@@ -21,6 +21,24 @@
 #     - Interpretable & Reliable AI
 #     - Data-Limited Learning
 
+- title: ACORN
+  description: We increasingly use machine learning to label scientific datasets. The models we develop and deploy are improving all the time, but they are not and will likely never be perfect. Mistakes matter, as errors can propagate into our scientific understanding, particularly when systematically biased. Very reasonably, scientists thus review substantial proportions of ML-generated labels to verify or correct mistakes in pursuit of ensuring their scientific findings are not biased by ML. In this work, we focus on helping scientists allocate review effort efficiently and in alignment with their scientific goals. We focus on a specific class of scientists (ecologists) and a specific, widespread, and impactful modeling target (occupancy modeling, which estimates where species are likely to occur, conditioned on environmental factors). We introduce Active Continuous-Score Occupancy Modeling (ACORN), a method that incorporates ML predictions into occupancy models and strategically selects
+    samples for expert review by expected information gain for downstream ecological analysis. Across camera-trap and bioacoustic datasets, our method recovers ecological conclusions close to those obtained from fully human-labeled data, while requiring substantially fewer expert reviews than non-targeted review policies. Our results suggest that ML-assisted scientific workflows should optimize expert effort for downstream inference, rather than for classifier accuracy alone, especially when human review budget is limited.
+  themes:
+  - Computer Vision
+  - Biodiversity Monitoring
+  - Scientific Workflows
+  - Data-Limited Learning
+  publication_date: '2026-12-01'
+  year: 2026
+  image: https://drive.google.com/thumbnail?id=1FrgbMRB-Z5-77zNJiQEAGlTK0SMpfv8D&sz=w400
+  links:
+  - label: Website
+    url: https://timm.haucke.xyz/publications/acorn/
+  - label: Code
+    url: https://github.com/timmh/acorn
+  - label: Paper
+    url: https://arxiv.org/abs/2609.25657
 - title: Teach a Molmo2Fish
   description: Computer vision is increasingly used to automate recognition tasks in large ecological datasets, but more complex tasks such as multi-object tracking continue to pose challenges. As researchers seek to incorporate vision models in ecology workflows, various lines of research have explored how to make imperfect predictions useful through human-in-the-loop processes. We propose a new approach to working with imperfect tracking predictions through an interactive prediction correction workflow taking place as a conversation with a multimodal large language model, which we tailor to a sonar fish tracking dataset as an initial proof of concept. We investigate the performance of the tool, Molmo2Fish, across guided and unguided tasks, correcting its own predicted tracks and external tracks. We find that Molmo2Fish achieves high performance on fish tracking and track correction tasks, but there is still much room to improve on incorporating natural language guidance.
   themes:

@@ -10,6 +10,11 @@
 
 # Make sure to check how it looks using `jekyll serve`
 
+- title: ACORN
+  description: Efficient Expert Review for Species Occupancy Modeling
+  image: https://drive.google.com/thumbnail?id=1cxFPVSVkCnfJqSnGn_NcpRFNvGRwOfUA&sz=w1600
+  link: https://arxiv.org/abs/2609.25657
+  date: '2026-12-01'
 - title: Teach a Molmo2Fish
   description: Towards interactive fish tracking with natural language guidance
   image: https://drive.google.com/thumbnail?id=1isAWId-i6bpnYHfcszOeTYJnhy791rwE&sz=w1600
