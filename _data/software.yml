@@ -21,6 +21,24 @@
 #     - Interpretable & Reliable AI
 #     - Data-Limited Learning
 
+- title: MoveBench
+  description: Understanding and predicting wildlife movement is critical for ecology and conservation. Advancements in animal tracking technologies like GPS have allowed scientists to track and record wildlife movement at unprecedented scales and resolutions and for an increasingly diverse array of species. The ability to predict how future animal movement might respond to various environmental changes could revolutionize conservation decision making, yet we currently do not have methods for robustly forecasting animal movement. There is growing interest in predictive methods that could do so, but no established datasets or evaluation protocols for developing and evaluating forecasting methods. We introduce MoveBench, the first large-scale benchmark dataset for probabilistic wildlife movement forecasting, containing 2.6M GPS locations from 800 individuals across 110 species in 127 countries, paired with 160 environmental variables to be used alongside location data for predicting movement.
+    The benchmark provides a public testbed for developing and testing movement methods, enabling standardized evaluation and providing a foundation for methodological advances.
+  themes:
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
+  publication_date: '2026-12-08'
+  year: 2026
+  image: https://drive.google.com/thumbnail?id=1d_S6bISQDNkT9FzvzNpBrHeFT8gpK35L&sz=w400
+  links:
+  - label: Website
+    url: https://data.csail.mit.edu/movebench/
+  - label: Code
+    url: https://github.com/justinkay/movebench
+  - label: Data
+    url: https://data.csail.mit.edu/movebench/data.html
+  - label: Paper
+    url: https://arxiv.org/pdf/2609.15780
 - title: ACORN
   description: We increasingly use machine learning to label scientific datasets. The models we develop and deploy are improving all the time, but they are not and will likely never be perfect. Mistakes matter, as errors can propagate into our scientific understanding, particularly when systematically biased. Very reasonably, scientists thus review substantial proportions of ML-generated labels to verify or correct mistakes in pursuit of ensuring their scientific findings are not biased by ML. In this work, we focus on helping scientists allocate review effort efficiently and in alignment with their scientific goals. We focus on a specific class of scientists (ecologists) and a specific, widespread, and impactful modeling target (occupancy modeling, which estimates where species are likely to occur, conditioned on environmental factors). We introduce Active Continuous-Score Occupancy Modeling (ACORN), a method that incorporates ML predictions into occupancy models and strategically selects
     samples for expert review by expected information gain for downstream ecological analysis. Across camera-trap and bioacoustic datasets, our method recovers ecological conclusions close to those obtained from fully human-labeled data, while requiring substantially fewer expert reviews than non-targeted review policies. Our results suggest that ML-assisted scientific workflows should optimize expert effort for downstream inference, rather than for classifier accuracy alone, especially when human review budget is limited.
@@ -39,6 +57,19 @@
     url: https://github.com/timmh/acorn
   - label: Paper
     url: https://arxiv.org/abs/2609.25657
+- title: Scrub Data
+  description: Data curation—the process of collecting, cleaning, and joining raw datasets forunified analysis—is a time-consuming yet crucial part of any data science project.With the emergence of powerful agentic coding tools, it is tempting to “vibecurate—i.e., to prompt AI agents to perform data curation operations and blindlytrust their outputs in order to finish work more quickly. However, this can ex-acerbate two key challenges that already plague manual data curation workflows:reproducibility—the ability to trace the exact set of modifications applied to rawdatasets—and verifiability—the ability to audit changes and confirm that datais processed properly. To address these issues, we introduce Scrub Data, aframework that enables the use of AI agents in data curation workflows whiletransparently maintaining both reproducibility and verifiability. The frameworkinvolves an interactive data curation loop between a user and an AI agent, backedby a data provenance graph that tracks and
+    versions all dataset updates. Thedata graph requires that all updates are formatted as self-contained executablesteps, allowing any version of a dataset to be reconstructed from raw data byplaying forward the transformations stored in the graph. This workflow takesplace within a lightweight web application that is designed to be modified byusers and agents in real-time to create custom visualization tools for identify-ing data curation needs and verifying outcomes. We demonstrate the useful-ness of the framework with a real data curation use case from animal move-ment ecology. Starting with 89M raw GPS coordinates, we use the frameworkto curate a benchmark dataset of 2.5M coordinates to be used for machine learn-ing or statistical analysis.
+  themes:
+  - Scientific Workflows
+  publication_date: '2026-09-23'
+  year: 2026
+  image: https://drive.google.com/thumbnail?id=1tOLE7p1rUV_TwoDHZ1AMMTYtqAEMzuq8&sz=w400
+  links:
+  - label: Code
+    url: https://github.com/justinkay/scrubdata
+  - label: Paper
+    url: https://www.biorxiv.org/content/10.64898/2026.09.19.752880.abstract
 - title: Teach a Molmo2Fish
   description: Computer vision is increasingly used to automate recognition tasks in large ecological datasets, but more complex tasks such as multi-object tracking continue to pose challenges. As researchers seek to incorporate vision models in ecology workflows, various lines of research have explored how to make imperfect predictions useful through human-in-the-loop processes. We propose a new approach to working with imperfect tracking predictions through an interactive prediction correction workflow taking place as a conversation with a multimodal large language model, which we tailor to a sonar fish tracking dataset as an initial proof of concept. We investigate the performance of the tool, Molmo2Fish, across guided and unguided tasks, correcting its own predicted tracks and external tracks. We find that Molmo2Fish achieves high performance on fish tracking and track correction tasks, but there is still much room to improve on incorporating natural language guidance.
   themes:

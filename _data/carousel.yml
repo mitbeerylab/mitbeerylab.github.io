@@ -10,11 +10,21 @@
 
 # Make sure to check how it looks using `jekyll serve`
 
+- title: MoveBench
+  description: A Benchmark for Global-Scale Wildlife Movement Forecasting
+  image: https://drive.google.com/thumbnail?id=1W6v1Ws-wnRtmcjxkgoSMcaaiH-6XI3lt&sz=w1600
+  link: https://arxiv.org/pdf/2609.15780
+  date: '2026-12-08'
 - title: ACORN
   description: Efficient Expert Review for Species Occupancy Modeling
   image: https://drive.google.com/thumbnail?id=1cxFPVSVkCnfJqSnGn_NcpRFNvGRwOfUA&sz=w1600
   link: https://arxiv.org/abs/2609.25657
   date: '2026-12-01'
+- title: Scrub Data
+  description: A Framework for Reproducible Data Curation with AI Coding Agents
+  image: https://drive.google.com/thumbnail?id=1yUS8V1lJfrXkI3nPu5JuFSYIcLARszsn&sz=w1600
+  link: https://www.biorxiv.org/content/10.64898/2026.09.19.752880.abstract
+  date: '2026-09-23'
 - title: Teach a Molmo2Fish
   description: Towards interactive fish tracking with natural language guidance
   image: https://drive.google.com/thumbnail?id=1isAWId-i6bpnYHfcszOeTYJnhy791rwE&sz=w1600
