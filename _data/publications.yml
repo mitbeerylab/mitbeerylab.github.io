@@ -71,25 +71,49 @@
   journal: Remote Sensing in Ecology and Conservation
   year: 2026
   url: https://doi.org/10.1002/rse2.70055
-  themes: []
+  themes:
+  - Computer Vision
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
+  - Interpretable & Reliable AI
   doi: 10.1002/rse2.70055
-  suggested_themes: []
+  suggested_themes:
+  - Computer Vision
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
+  - Interpretable & Reliable AI
 - title: 'Towards ‘digital ecology’: Advances in integrating artificial intelligence from data generation to ecological insight'
   authors: D. Tuia, Sara Beery, Blair R. Costelloe, Ruth Y. Oliver, Nicolas Lecomte
   journal: Methods in Ecology and Evolution
   year: 2026
   url: https://doi.org/10.1111/2041-210x.70243
-  themes: []
+  themes:
+  - Computer Vision
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
   doi: 10.1111/2041-210x.70243
-  suggested_themes: []
+  suggested_themes:
+  - Computer Vision
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
 - title: 'Deep in the Jungle: Towards Automating Chimpanzee Population Estimation'
   authors: Tom Raynes, Otto Brookes, T. Haucke, Lukas Boesch, A. Crunchant, H. Kühl, Sara Beery, M. Mirmehdi, T. Burghardt
   journal: arXiv.org
   year: 2026
   url: https://doi.org/10.48550/arxiv.2601.22917
-  themes: []
+  themes:
+  - Computer Vision
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
+  - Scientific Workflows
+  - Interpretable & Reliable AI
   doi: 10.48550/arxiv.2601.22917
-  suggested_themes: []
+  suggested_themes:
+  - Computer Vision
+  - Datasets & Benchmarks
+  - Biodiversity Monitoring
+  - Scientific Workflows
+  - Interpretable & Reliable AI
 - title: 'Finer-Personalization Rank: Fine-Grained Retrieval Examines Identity Preservation for Personalized Generation'
   authors: Connor Kilrain, David E. Carlyn, Julia Chae, Sara Beery, Wei-Lun Chao, Jianyang Gu
   journal: arXiv.org
