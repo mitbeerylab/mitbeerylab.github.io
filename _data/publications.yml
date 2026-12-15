@@ -60,12 +60,8 @@
   journal: Unknown venue
   year: 2026
   url: https://www.semanticscholar.org/paper/1c893e09169df0f0853ecf03aa016be9ce13997a
-  themes:
-  - Datasets & Benchmarks
-  - Data-Limited Learning
-  suggested_themes:
-  - Datasets & Benchmarks
-  - Data-Limited Learning
+  themes: []
+  suggested_themes: []
 - title: 'From snapshots to continuous estimates: Augmenting citizen science with computer vision for fish monitoring'
   authors: Zhongqi Chen, T. Haucke, Sara Beery, Keven Bennett, Austin Powell, Lydia Zuehsow, Robert E. Vincent, Linda A. Deegan
   journal: Remote Sensing in Ecology and Conservation
@@ -87,33 +83,17 @@
   journal: Methods in Ecology and Evolution
   year: 2026
   url: https://doi.org/10.1111/2041-210x.70243
-  themes:
-  - Computer Vision
-  - Datasets & Benchmarks
-  - Biodiversity Monitoring
+  themes: []
   doi: 10.1111/2041-210x.70243
-  suggested_themes:
-  - Computer Vision
-  - Datasets & Benchmarks
-  - Biodiversity Monitoring
+  suggested_themes: []
 - title: 'Deep in the Jungle: Towards Automating Chimpanzee Population Estimation'
   authors: Tom Raynes, Otto Brookes, T. Haucke, Lukas Boesch, A. Crunchant, H. Kühl, Sara Beery, M. Mirmehdi, T. Burghardt
   journal: arXiv.org
   year: 2026
   url: https://doi.org/10.48550/arxiv.2601.22917
-  themes:
-  - Computer Vision
-  - Datasets & Benchmarks
-  - Biodiversity Monitoring
-  - Scientific Workflows
-  - Interpretable & Reliable AI
+  themes: []
   doi: 10.48550/arxiv.2601.22917
-  suggested_themes:
-  - Computer Vision
-  - Datasets & Benchmarks
-  - Biodiversity Monitoring
-  - Scientific Workflows
-  - Interpretable & Reliable AI
+  suggested_themes: []
 - title: 'Finer-Personalization Rank: Fine-Grained Retrieval Examines Identity Preservation for Personalized Generation'
   authors: Connor Kilrain, David E. Carlyn, Julia Chae, Sara Beery, Wei-Lun Chao, Jianyang Gu
   journal: arXiv.org
