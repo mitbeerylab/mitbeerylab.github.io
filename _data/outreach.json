@@ -1,17 +1,102 @@
 {
   "counts": {
-    "total": 32,
-    "talks": 17,
-    "teaching": 15
+    "total": 42,
+    "talks": 25,
+    "teaching": 17
   },
   "items": [
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "From Anecdote to Evidence: Studying Rare Behavior with AI",
+      "publish_date": "2026-10-26",
+      "publish_date_display": "26 Oct 2026",
+      "speaker": "Shir Bar",
+      "host": "Mind-IL Ecology & Conservation Biology Conference, Tel Aviv, Israel. Best Talk Award.",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
+    },
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "Marine monitoring & computer vision",
+      "publish_date": "2026-10-23",
+      "publish_date_display": "23 Oct 2026",
+      "speaker": "Shir Bar",
+      "host": "AI & Sustainability course, Worcester Polytechnic Institute (WPI)",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
+    },
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "Seeing Above and Below the Canopy: Modeling and Interpreting Species Occupancy with Deep Multi-modal Habitat Representations",
+      "publish_date": "2026-08-06",
+      "publish_date_display": "06 Aug 2026",
+      "external": "https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/abstract.cfm?sid=6421&tid=6422",
+      "speaker": "Timm Haucke",
+      "host": "Joint Statistical Meeting 2026",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
+    },
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "Scaling Biodiversity Monitoring with Foundation Models and Ecological Observations",
+      "publish_date": "2026-07-29",
+      "publish_date_display": "29 Jul 2026",
+      "external": "https://planion.events/e/esa/am2026/sessions/819030/",
+      "speaker": "Lauren Gillespie",
+      "host": "2026 ESA Annual Meeting",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
+    },
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "From Anecdote to Evidence: Studying Rare Behavior with AI",
+      "publish_date": "2026-07-17",
+      "publish_date_display": "17 Jul 2026",
+      "speaker": "Shir Bar",
+      "host": "Invited talk, Animal Behavior Society (ABS) Past-President\u2019s Symposium",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
+    },
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "Seeing Above and Below the Canopy: Improving Occupancy Models with Deep Multi-modal Habitat Representations",
+      "publish_date": "2026-02-18",
+      "publish_date_display": "18 Feb 2026",
+      "external": "https://ictc2026.com/",
+      "speaker": "Timm Haucke",
+      "host": "International Conservation Technology Conference",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
+    },
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "Opportunities and Challenges for Mapping Fine-Scale Vegetation Change Across California with Deep Learning",
+      "publish_date": "2026-02-06",
+      "publish_date_display": "06 Feb 2026",
+      "external": "https://youtu.be/BcrPqM-ryME?si=QjA7_jYNl4E-pPs0",
+      "speaker": "Lauren Gillespie",
+      "host": "California Native Plant Society 2026 Conference",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
+    },
     {
       "type": "teaching",
       "type_label": "Teaching & Community Building",
       "title": "6.S891/6.S893/12.S992 AI for Climate Action",
       "publish_date": "2026-02-01",
       "publish_date_display": "Feb 2026",
-      "external": "https://ai4climateaction.github.io/"
+      "external": "https://ai4climateaction.github.io/",
+      "speaker": "Sara Beery",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "teaching",
@@ -19,7 +104,11 @@
       "title": "Workshop on Computer Vision Methods for Ecology",
       "publish_date": "2026-01-01",
       "publish_date_display": "Jan 2026",
-      "external": "http://cv4ecology.csail.mit.edu/"
+      "external": "http://cv4ecology.csail.mit.edu/",
+      "speaker": "Sara Beery, Shir Bar",
+      "host": "CV4Ecology",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "teaching",
@@ -27,7 +116,23 @@
       "title": "Co-Instructing 1.091: Traveling Research Environmental Experiences",
       "publish_date": "2026-01-01",
       "publish_date_display": "Jan 2026",
-      "external": "https://cee.mit.edu/trex_1091/"
+      "external": "https://cee.mit.edu/trex_1091/",
+      "speaker": "Rupa Kurinchi-Vendhan",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
+    },
+    {
+      "type": "talk",
+      "type_label": "Talk",
+      "title": "Leverage the growing wave of ecological data using AI image recognition",
+      "publish_date": "2025-12-02",
+      "publish_date_display": "02 Dec 2025",
+      "external": "https://winoda.de/en/event/webinar-ecological-data-ai-image-recognition/",
+      "speaker": "Timm Haucke",
+      "host": "WiNoDa Knowledge Lab",
+      "speaker_label": "Speaker",
+      "host_label": "Host"
     },
     {
       "type": "talk",
@@ -59,7 +164,11 @@
       "title": "Co-Instructing 6.7960 - Deep Learning",
       "publish_date": "2025-09-01",
       "publish_date_display": "Sep 2025",
-      "external": "https://deeplearning6-7960.github.io/"
+      "external": "https://deeplearning6-7960.github.io/",
+      "speaker": "Sara Beery",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "talk",
@@ -79,7 +188,11 @@
       "title": "2025 AI upskilling workshop for former US/state environmental scientists",
       "publish_date": "2025-05-01",
       "publish_date_display": "May 2025",
-      "external": "https://cv4ecology.caltech.edu/ai-upskilling-workshop-2025.html"
+      "external": "https://cv4ecology.caltech.edu/ai-upskilling-workshop-2025.html",
+      "speaker": "Sara Beery, Justin Kay",
+      "host": "CV4Ecology",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "talk",
@@ -135,7 +248,11 @@
       "title": "6.S954 Computer Vision and Planetary Health",
       "publish_date": "2025-02-01",
       "publish_date_display": "Feb 2025",
-      "external": "https://cv4planet.github.io/"
+      "external": "https://cv4planet.github.io/",
+      "speaker": "Sara Beery, Justin Kay",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "teaching",
@@ -143,7 +260,11 @@
       "title": "Workshop on Computer Vision Methods for Ecology",
       "publish_date": "2025-01-01",
       "publish_date_display": "Jan 2025",
-      "external": "https://cv4ecology.caltech.edu/"
+      "external": "https://cv4ecology.caltech.edu/",
+      "speaker": "Sara Beery, Julia Chae",
+      "host": "CV4Ecology",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "teaching",
@@ -156,10 +277,26 @@
     {
       "type": "teaching",
       "type_label": "Teaching & Community Building",
+      "title": "Co-Instructing Deep Learning for Ecology",
+      "publish_date": "2024-12-01",
+      "publish_date_display": "Dec 2024",
+      "external": "https://sites.google.com/aims.ac.za/dl4ecology-course/learning-outcomes/december-2024",
+      "speaker": "Sara Beery",
+      "host": "African Institute for Mathematical Sciences",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
+    },
+    {
+      "type": "teaching",
+      "type_label": "Teaching & Community Building",
       "title": "Co-Instructing 6.7960 - Deep Learning",
       "publish_date": "2024-09-01",
       "publish_date_display": "Sep 2024",
-      "external": "https://phillipi.github.io/6.7960/"
+      "external": "https://phillipi.github.io/6.7960/",
+      "speaker": "Sara Beery",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "teaching",
@@ -167,7 +304,11 @@
       "title": "African Computer Vision Summer School (ACVSS)",
       "publish_date": "2024-07-01",
       "publish_date_display": "Jul 2024",
-      "external": "https://www.acvss.ai/past-editions/2024"
+      "external": "https://www.acvss.ai/past-editions/2024",
+      "speaker": "Sara Beery",
+      "host": "Microsoft Research Institute (MARI)",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "talk",
@@ -187,7 +328,11 @@
       "title": "Co-Instructing 6.8300/6.8301: Advances in Computer Vision",
       "publish_date": "2024-02-01",
       "publish_date_display": "Feb 2024",
-      "external": "https://advances-in-vision.github.io/"
+      "external": "https://advances-in-vision.github.io/",
+      "speaker": "Sara Beery",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "talk",
@@ -206,8 +351,12 @@
       "type_label": "Teaching & Community Building",
       "title": "Imageomics Course",
       "publish_date": "2024-01-01",
-      "publish_date_display": "2024",
-      "external": "https://imageomics.osu.edu/"
+      "publish_date_display": "Jan 2024",
+      "external": "https://imageomics.osu.edu/",
+      "speaker": "Sara Beery",
+      "host": "The Ohio State University",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "teaching",
@@ -215,7 +364,11 @@
       "title": "Co-Instructing 1.091: Traveling Research Environmental Experiences",
       "publish_date": "2024-01-01",
       "publish_date_display": "Jan 2024",
-      "external": "https://cee.mit.edu/trex_1091/"
+      "external": "https://cee.mit.edu/trex_1091/",
+      "speaker": "Timm Haucke",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "talk",
@@ -271,7 +424,11 @@
       "title": "Co-Instructing 6.S898 - Deep Learning",
       "publish_date": "2023-09-01",
       "publish_date_display": "Sep 2023",
-      "external": "https://phillipi.github.io/6.s898/"
+      "external": "https://phillipi.github.io/6.s898/",
+      "speaker": "Sara Beery",
+      "host": "MIT",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "talk",
@@ -304,6 +461,18 @@
       "publish_date": "2023-01-01",
       "publish_date_display": "Jan 2023",
       "external": "https://mlssafrica.com/"
+    },
+    {
+      "type": "teaching",
+      "type_label": "Teaching & Community Building",
+      "title": "Machine Learning Summer School (MLSS)",
+      "publish_date": "2023-01-01",
+      "publish_date_display": "Jan 2023",
+      "external": "https://mlssafrica.com/",
+      "speaker": "Sara Beery",
+      "host": "University of Stellenbosch",
+      "speaker_label": "Instructor(s)",
+      "host_label": "Institution"
     },
     {
       "type": "talk",

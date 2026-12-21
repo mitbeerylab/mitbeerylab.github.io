@@ -187,8 +187,8 @@ def normalize_row(row, item_type: str, label: str, relative_path: str):
     external = value_for(row, HEADER_ALIASES["external"])
     publish_date = normalized_publish_date(row)
 
-    if not title or not raw_date_display or not external:
-        raise ValueError(f"{relative_path} entries must include Title, Date, and External.")
+    if not title or not raw_date_display:
+        raise ValueError(f"{relative_path} entries must include Title and Date.")
 
     normalized = {
         "type": item_type,
@@ -196,8 +196,9 @@ def normalize_row(row, item_type: str, label: str, relative_path: str):
         "title": title,
         "publish_date": publish_date,
         "publish_date_display": display_date_for(row, item_type),
-        "external": external,
     }
+    if external:
+        normalized["external"] = external
     speaker = value_for(row, HEADER_ALIASES["speaker"])
     host = value_for(row, HEADER_ALIASES["host"])
     if speaker:
